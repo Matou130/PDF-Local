@@ -1,6 +1,6 @@
 # PDF local
 
-**Le convertisseur PDF privé, simple et 100 % local pour Windows.**
+**Le convertisseur PDF privé, simple et 100 % local pour Windows Et Android.**
 
 PDF local est une application de bureau Windows permettant de convertir différents types de fichiers en documents PDF, sans nécessiter de connexion Internet et sans envoyer vos documents sur un serveur externe.
 
